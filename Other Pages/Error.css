@@ -1,0 +1,14 @@
+h1{
+    text-align: center;
+    color:#08239e;
+}
+
+p{
+    text-align: center;
+    color: #08239e;
+}
+
+body{
+    background-image: url("../Assets/Images/coconut.jpg");
+    background-repeat: repeat;
+}

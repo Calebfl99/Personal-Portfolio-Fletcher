@@ -1,0 +1,36 @@
+h1{
+  text-align: center;
+  color: #0fe92c;
+  font-size: 30px;
+}
+
+p{
+  text-align: center;
+  color: #06da22;
+  font-size: 18px;
+}
+
+body{ /* Credit to Temani Afif for the general look of the background/animation */
+  --s: 56px;
+  --g: 10px; 
+  --c: #0b70a7;
+  --_l: #0000 calc(33% - .866*var(--g)),var(--c) calc(33.2% - .866*var(--g)) 33%,#0000 34%;
+  background:
+    repeating-linear-gradient(var(--c) 0 var(--g), #0000 0 50%)
+     0 calc(.866*var(--s) - var(--g)/2),
+    conic-gradient(from -150deg at var(--g) 50%,var(--c) 120deg,#0000 0),
+    linear-gradient(-120deg,var(--_l)),linear-gradient( -60deg,var(--_l))
+    #0B486B;
+  background-size: var(--s) calc(3.466*var(--s));
+}
+
+.bad{
+    font-size: xx-small;
+}
+
+@media screen and (max-width: 600px) {
+  iframe {   
+    flex-direction: column;
+    font-size: 85%;
+  }
+}
